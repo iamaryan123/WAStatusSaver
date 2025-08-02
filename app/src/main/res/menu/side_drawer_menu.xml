@@ -1,0 +1,23 @@
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_icon1"
+        android:icon="@drawable/ic_baseline_image_24"
+        android:title="Icon 1"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_icon2"
+        android:icon="@drawable/back"
+        android:title="Icon 2"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_icon3"
+        android:icon="@drawable/back"
+        android:title="Icon 3"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_icon4"
+        android:icon="@drawable/back"
+        android:title="Icon 4"
+        app:showAsAction="always" />
+</menu>

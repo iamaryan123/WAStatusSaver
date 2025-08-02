@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "264458014752",
+    "project_id": "status-saver-pro-appntox",
+    "storage_bucket": "status-saver-pro-appntox.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:264458014752:android:8436da4fd79de79828ec45",
+        "android_client_info": {
+          "package_name": "com.appntox.statussavermax"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "264458014752-s4os1gjt8dngs0uonm4h037eg7h68u6e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfJm_4kAni84SLJCdvMrDkJsKsqDfkfls"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "264458014752-s4os1gjt8dngs0uonm4h037eg7h68u6e.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

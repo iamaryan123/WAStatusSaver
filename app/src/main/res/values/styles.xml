@@ -1,0 +1,22 @@
+<!-- res/values/styles.xml -->
+<resources>
+
+    <!-- Your other styles here -->
+
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Customize your theme here. -->
+
+        <item name="colorPrimaryDark">#1DB06F</item> <!-- Change this line -->
+
+    </style>
+
+    <style name="CustomSpinnerStyle" parent="Widget.AppCompat.Spinner">
+    <item name="android:spinnerMode">dropdown</item>
+    <item name="android:popupBackground">@color/white</item>
+    <item name="android:backgroundTint">#128C7E</item> <!-- Green color for the dropdown icon -->
+    <item name="android:dropDownSelector">#128C7E</item> <!-- Optional for dropdown selector -->
+</style>
+
+
+
+</resources>
